@@ -1179,6 +1179,10 @@ impl App {
     }
 
     fn banners(&mut self, ui: &mut Ui) {
+        // Mode screenshot dokumentasi: tanpa banner peringatan.
+        if std::env::var_os("INFINIX_CC_SHOT").is_some() {
+            return;
+        }
         let s = self.s.clone();
         if s.cc_running {
             banner(ui, WARN, |ui| {
