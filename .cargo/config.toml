@@ -1,0 +1,4 @@
+# Mesin ini tidak punya MSVC Build Tools: build memakai toolchain GNU
+# (rust-toolchain.toml) dengan GCC dari MSYS2.
+[target.x86_64-pc-windows-gnu]
+linker = "C:/msys64/mingw64/bin/gcc.exe"

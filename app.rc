@@ -1,0 +1,4 @@
+#define RT_MANIFEST 24
+1 ICON "assets/app.ico"
+2 ICON "assets/favicon.ico"
+1 RT_MANIFEST "app.manifest"
